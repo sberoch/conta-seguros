@@ -1,0 +1,440 @@
+<!DOCTYPE html>
+<html lang="es-ar">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Conta Seguros — Estudio Contable y de Seguros | Córdoba</title>
+  <meta name="description" content="Conta Seguros: respaldo profesional contable y de seguros en Córdoba. Más de 15 años acompañando a emprendedores, profesionales y empresas a crecer seguros.">
+  <link rel="icon" type="image/svg+xml" href="img/logo.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Figtree:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="header" id="header">
+    <div class="header-inner">
+      <a href="index.html" class="logo-link">
+        <img src="img/logo-white.svg" alt="Conta Seguros" class="logo">
+      </a>
+
+      <button class="hamburger" id="hamburger" aria-label="Abrir menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="nav" id="nav">
+        <ul class="nav-list">
+          <li class="nav-item"><a href="index.html">Inicio</a></li>
+          <li class="nav-item"><a href="servicios.html">Estudio Contable</a></li>
+          <li class="nav-item has-submenu">
+            <a href="seguros.html">Seguros <svg class="chevron" width="10" height="6" viewBox="0 0 10 6"><path d="M1 1l4 4 4-4" stroke="currentColor" stroke-width="1.5" fill="none"/></svg></a>
+            <ul class="submenu">
+              <li><a href="seguros.html#individuales">Seguros Individuales</a></li>
+              <li><a href="seguros.html#empresas">Seguros de Empresas</a></li>
+              <li><a href="seguros.html#agropecuarios">Seguros Agropecuarios</a></li>
+            </ul>
+          </li>
+          <li class="nav-item"><a href="contacto.html">Contacto</a></li>
+        </ul>
+        <a href="contacto.html" class="nav-cta">Cotizar</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero with Parallax -->
+  <section class="hero" id="hero">
+    <div class="parallax-bg" data-parallax="0.4">
+      <img src="img/hero-bg.jpg" alt="" class="parallax-img">
+    </div>
+    <div class="hero-overlay"></div>
+    <div class="container hero-container">
+      <div class="hero-content">
+        <div class="hero-badge">Estudio Contable &middot; Seguros &middot; Córdoba</div>
+        <h1 class="hero-title">Respaldo profesional <em>para crecer seguros</em></h1>
+        <p class="hero-sub">Acompañamos a emprendedores, profesionales y empresas con un servicio integral que une administración contable y protección a través de seguros confiables.</p>
+        <div class="hero-actions">
+          <a href="contacto.html" class="btn btn-primary">Solicitar consulta <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5"/></svg></a>
+          <a href="seguros.html" class="btn btn-outline">Conocer seguros</a>
+        </div>
+      </div>
+    </div>
+    <div class="hero-scroll-hint">
+      <span>Scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- Two Pillars -->
+  <section class="section-pillars">
+    <div class="container">
+      <div class="pillars-header" data-reveal>
+        <span class="section-label">Dos áreas, un mismo respaldo</span>
+        <h2 class="pillars-heading">Cuidamos <em>lo que más valorás</em></h2>
+        <p class="pillars-intro">Más allá de la contabilidad, nos posicionamos como protectores del patrimonio y los proyectos de cada cliente. Una firma especializada en simplificar la gestión y asegurar el futuro.</p>
+      </div>
+      <div class="pillars-grid" data-stagger>
+        <a href="servicios.html" class="pillar-card">
+          <div class="pillar-icon">
+            <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="1"/><path d="M3 9h18"/><path d="M9 21V9"/><path d="M14 13h4"/><path d="M14 17h4"/></svg>
+          </div>
+          <h3 class="pillar-title">Estudio Contable</h3>
+          <p class="pillar-desc">Liquidación impositiva, balances, asesoramiento laboral y societario. Atendemos monotributistas, responsables inscriptos y sociedades comerciales con seguimiento mensual.</p>
+          <span class="pillar-link">Ver servicios contables &rarr;</span>
+        </a>
+        <a href="seguros.html" class="pillar-card">
+          <div class="pillar-icon">
+            <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 2L4 6v6c0 5 3.5 9 8 10 4.5-1 8-5 8-10V6l-8-4z"/><path d="M9 12l2 2 4-4"/></svg>
+          </div>
+          <h3 class="pillar-title">Seguros</h3>
+          <p class="pillar-desc">Seguros individuales, de empresas y agropecuarios. Asesoramiento integral con las principales aseguradoras del país para proteger tu auto, hogar, empresa o producción.</p>
+          <span class="pillar-link">Ver coberturas &rarr;</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section class="section-about">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-text-col" data-reveal>
+          <span class="section-label">Quiénes somos</span>
+          <h2 class="about-heading">Una firma especializada en <em>contabilidad y seguros</em></h2>
+          <p class="about-text">Conta Seguros nace para acompañar a emprendedores, profesionales y empresas que buscan estabilidad financiera y éxito sostenido. Combinamos en un mismo equipo el conocimiento contable con la experiencia en seguros.</p>
+          <p class="about-text">Nuestra misión es simplificar la administración contable y asegurar el futuro de nuestros clientes a través de un servicio confiable, personalizado y transparente.</p>
+
+          <div class="about-pillar-list">
+            <div class="about-pillar">
+              <div class="about-pillar-num">01</div>
+              <div>
+                <h4>Profesionales con experiencia</h4>
+                <p>Contadores y productores asesores de seguros que comprenden la dinámica del negocio actual.</p>
+              </div>
+            </div>
+            <div class="about-pillar">
+              <div class="about-pillar-num">02</div>
+              <div>
+                <h4>Atención personalizada</h4>
+                <p>Cada cliente es atendido con compromiso personal y soluciones adaptadas a su realidad.</p>
+              </div>
+            </div>
+            <div class="about-pillar">
+              <div class="about-pillar-num">03</div>
+              <div>
+                <h4>Seguridad moderna</h4>
+                <p>Empleamos herramientas digitales que aseguran eficiencia operativa y procesos transparentes.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="about-img-col" data-reveal="right">
+          <div class="about-img-wrapper">
+            <img src="img/about.jpg" alt="Equipo profesional Conta Seguros" class="about-img">
+            <div class="about-img-accent"></div>
+            <div class="about-img-tag">
+              <div class="num">+15</div>
+              <div class="lbl">Años de respaldo</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Stats -->
+  <section class="section-stats">
+    <div class="container">
+      <div class="stats-grid" data-stagger>
+        <div class="stat-item">
+          <div class="stat-number">+15</div>
+          <div class="stat-label">Años de experiencia</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-number">+800</div>
+          <div class="stat-label">Clientes acompañados</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-number">+20</div>
+          <div class="stat-label">Aseguradoras aliadas</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-number">2</div>
+          <div class="stat-label">Áreas integradas</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Parallax Break -->
+  <section class="parallax-break">
+    <div class="parallax-bg" data-parallax="0.3">
+      <img src="img/parallax-mid.jpg" alt="" class="parallax-img">
+    </div>
+    <div class="parallax-break-overlay"></div>
+    <div class="parallax-break-content" data-reveal>
+      <blockquote class="parallax-quote">
+        &ldquo;Cuidamos lo que más valorás. Vamos más allá de los números: somos socios estratégicos en el crecimiento y la protección de tu patrimonio.&rdquo;
+      </blockquote>
+      <div class="parallax-quote-attr">— Conta Seguros</div>
+    </div>
+  </section>
+
+  <!-- Services -->
+  <section class="section-services">
+    <div class="container">
+      <div class="services-header" data-reveal>
+        <span class="section-label">Servicios contables</span>
+        <h2 class="services-heading">Soluciones integrales <em>para cada estructura</em></h2>
+        <p class="services-intro">Adaptamos nuestro servicio al perfil tributario de cada cliente: monotributistas, responsables inscriptos y sociedades comerciales.</p>
+      </div>
+
+      <div class="services-grid" data-stagger>
+        <a href="servicios.html#monotributo" class="service-card">
+          <div class="service-card-number">01</div>
+          <div class="service-card-icon">
+            <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/><path d="M3.27 6.96L12 12.01l8.73-5.05"/><path d="M12 22.08V12"/></svg>
+          </div>
+          <h3 class="service-card-title">Monotributistas</h3>
+          <p class="service-card-desc">Facturación, control de cuentas, recategorizaciones y seguimiento mensual con proyección financiera para no llevarte sorpresas.</p>
+          <span class="service-card-link">Conocer más &rarr;</span>
+        </a>
+
+        <a href="servicios.html#responsables" class="service-card">
+          <div class="service-card-number">02</div>
+          <div class="service-card-icon">
+            <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="3" width="20" height="18" rx="2"/><path d="M2 8h20"/><path d="M8 12h3M8 16h5"/></svg>
+          </div>
+          <h3 class="service-card-title">Responsables Inscriptos</h3>
+          <p class="service-card-desc">Liquidaciones impositivas nacionales, provinciales y municipales. Confección de IVA digital, libros y conciliaciones.</p>
+          <span class="service-card-link">Conocer más &rarr;</span>
+        </a>
+
+        <a href="servicios.html#sociedades" class="service-card">
+          <div class="service-card-number">03</div>
+          <div class="service-card-icon">
+            <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 21h18"/><path d="M5 21V7l8-4v18"/><path d="M19 21V11l-6-4"/><path d="M9 9v.01"/><path d="M9 12v.01"/><path d="M9 15v.01"/><path d="M9 18v.01"/></svg>
+          </div>
+          <h3 class="service-card-title">Sociedades Comerciales</h3>
+          <p class="service-card-desc">Liquidaciones, libros IVA digital, control de cuentas, balances, plan de cuentas y constitución de sociedades.</p>
+          <span class="service-card-link">Conocer más &rarr;</span>
+        </a>
+
+        <a href="servicios.html#impuestos" class="service-card">
+          <div class="service-card-number">04</div>
+          <div class="service-card-icon">
+            <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
+          </div>
+          <h3 class="service-card-title">Impuestos</h3>
+          <p class="service-card-desc">Inscripciones, bajas, monotributo, declaraciones juradas, recategorizaciones y planes de pago ante AFIP y rentas provinciales.</p>
+          <span class="service-card-link">Conocer más &rarr;</span>
+        </a>
+
+        <a href="servicios.html#laboral" class="service-card">
+          <div class="service-card-number">05</div>
+          <div class="service-card-icon">
+            <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+          </div>
+          <h3 class="service-card-title">Laboral</h3>
+          <p class="service-card-desc">Liquidación de sueldos, libro de sueldos, declaraciones de aportes patronales y análisis de cargas sociales.</p>
+          <span class="service-card-link">Conocer más &rarr;</span>
+        </a>
+
+        <a href="servicios.html#societario" class="service-card">
+          <div class="service-card-number">06</div>
+          <div class="service-card-icon">
+            <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 3v18h18"/><path d="M7 16l4-6 4 4 5-8"/></svg>
+          </div>
+          <h3 class="service-card-title">Societario</h3>
+          <p class="service-card-desc">Constitución de sociedades, modificaciones estructurales, elección de tipo societario con análisis de impacto fiscal.</p>
+          <span class="service-card-link">Conocer más &rarr;</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Insurance Strip -->
+  <section class="section-insurance-strip">
+    <div class="container">
+      <div class="insurance-strip-header" data-reveal>
+        <span class="section-label">Área de seguros</span>
+        <h2 class="services-heading">Coberturas <em>para cada momento</em></h2>
+        <p class="services-intro">Trabajamos con las principales aseguradoras del país para que encuentres la protección adecuada en cada etapa: vida personal, empresa o campo.</p>
+      </div>
+
+      <div class="insurance-strip-grid" data-stagger>
+        <a href="seguros.html#individuales" class="insurance-card">
+          <div class="insurance-card-img"><img src="img/seguros-individuales.jpg" alt="Seguros Individuales"></div>
+          <div class="insurance-card-overlay"></div>
+          <div class="insurance-card-body">
+            <div class="insurance-card-tag">Personales</div>
+            <h3 class="insurance-card-title">Seguros Individuales</h3>
+            <p class="insurance-card-list">Auto · Moto · Hogar · Vida · Salud · Accidentes personales · Asistencia al viajero · Retiro</p>
+            <span class="insurance-card-link">Ver coberturas &rarr;</span>
+          </div>
+        </a>
+
+        <a href="seguros.html#empresas" class="insurance-card">
+          <div class="insurance-card-img"><img src="img/seguros-empresas.jpg" alt="Seguros de Empresas"></div>
+          <div class="insurance-card-overlay"></div>
+          <div class="insurance-card-body">
+            <div class="insurance-card-tag">Empresariales</div>
+            <h3 class="insurance-card-title">Seguros de Empresas</h3>
+            <p class="insurance-card-list">Flotas · Comercios e industrias · Construcción · Transporte de mercaderías · Caución · Aeronaves · Buques</p>
+            <span class="insurance-card-link">Ver coberturas &rarr;</span>
+          </div>
+        </a>
+
+        <a href="seguros.html#agropecuarios" class="insurance-card">
+          <div class="insurance-card-img"><img src="img/seguros-agro.jpg" alt="Seguros Agropecuarios"></div>
+          <div class="insurance-card-overlay"></div>
+          <div class="insurance-card-body">
+            <div class="insurance-card-tag">Campo &amp; Producción</div>
+            <h3 class="insurance-card-title">Seguros Agropecuarios</h3>
+            <p class="insurance-card-list">Granizo · Incendio · Multirriesgo agrícola · Silo bolsa · Ganado · Vehículos rurales · Transporte</p>
+            <span class="insurance-card-link">Ver coberturas &rarr;</span>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Sectors / Clients Parallax -->
+  <section class="parallax-sectors">
+    <div class="parallax-bg" data-parallax="0.25">
+      <img src="img/services-bg.jpg" alt="" class="parallax-img">
+    </div>
+    <div class="parallax-break-overlay"></div>
+    <div class="container">
+      <div class="sectors-content" data-reveal>
+        <span class="section-label section-label--light">A quién acompañamos</span>
+        <h2 class="sectors-heading">Trabajamos con <em>perfiles diversos</em></h2>
+        <div class="sectors-tags" data-stagger>
+          <span class="sector-tag">Emprendedores</span>
+          <span class="sector-tag">Profesionales independientes</span>
+          <span class="sector-tag">Comercios</span>
+          <span class="sector-tag">PyMEs</span>
+          <span class="sector-tag">Productores agropecuarios</span>
+          <span class="sector-tag">Industria</span>
+          <span class="sector-tag">Servicios</span>
+          <span class="sector-tag">Construcción</span>
+          <span class="sector-tag">Transporte</span>
+          <span class="sector-tag">Gastronomía</span>
+          <span class="sector-tag">Familias</span>
+          <span class="sector-tag">Sociedades</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Team -->
+  <section class="section-team">
+    <div class="container">
+      <div class="team-grid">
+        <div class="team-img-col" data-reveal="left">
+          <div class="team-img-wrapper">
+            <img src="img/team.jpg" alt="Equipo Conta Seguros" class="team-img">
+          </div>
+        </div>
+        <div class="team-text-col" data-reveal>
+          <span class="section-label">Nuestro equipo</span>
+          <h2 class="team-heading">Profesionales que <em>entienden tu negocio</em></h2>
+          <p class="team-text">Estamos formados en contabilidad, impuestos y seguros, lo que nos permite ofrecer una mirada integral sobre la situación de cada cliente. Nos especializamos en escuchar primero y proponer después.</p>
+          <ul class="team-features">
+            <li>
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6L9 17l-5-5"/></svg>
+              Contadores Públicos matriculados
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6L9 17l-5-5"/></svg>
+              Productores Asesores de Seguros (SSN)
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6L9 17l-5-5"/></svg>
+              Especialistas en monotributo y PyMEs
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6L9 17l-5-5"/></svg>
+              Asesores en seguros agropecuarios
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA Parallax -->
+  <section class="parallax-cta">
+    <div class="parallax-bg" data-parallax="0.35">
+      <img src="img/parallax-cta.jpg" alt="" class="parallax-img">
+    </div>
+    <div class="parallax-cta-overlay"></div>
+    <div class="parallax-cta-content" data-reveal>
+      <h2 class="cta-heading">Crezcamos <em>juntos y seguros</em></h2>
+      <p class="cta-sub">Solicitá una consulta sin compromiso. Analizamos tu situación contable y de seguros, y te proponemos un plan a la medida de tu empresa o tu familia.</p>
+      <div class="cta-actions">
+        <a href="contacto.html" class="btn btn-primary btn-lg">Agendar consulta <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5"/></svg></a>
+        <a href="https://wa.me/5493564201345?text=Hola%20Conta%20Seguros%2C%20quisiera%20m%C3%A1s%20informaci%C3%B3n" class="btn btn-outline btn-lg" target="_blank" rel="noopener">Escribir por WhatsApp</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section class="section-contact">
+    <div class="container">
+      <div class="contact-grid" data-reveal>
+        <div class="contact-col">
+          <div class="contact-logo-wrap">
+            <img src="img/logo.svg" alt="Conta Seguros" class="contact-logo">
+          </div>
+          <p class="contact-tagline">Respaldo profesional contable y de seguros. Cuidamos lo que más valorás.</p>
+        </div>
+        <div class="contact-col">
+          <h3 class="contact-title">Oficina</h3>
+          <p>C. Castelli 2938</p>
+          <p>San Francisco, Córdoba</p>
+          <p>Argentina</p>
+        </div>
+        <div class="contact-col">
+          <h3 class="contact-title">Contacto</h3>
+          <p><a href="tel:+543564201345">3564 - 201345</a></p>
+          <p><a href="tel:+543564564072">3564 - 564072</a></p>
+          <p><a href="tel:+543564697954">3564 - 697954</a></p>
+          <p><a href="mailto:micaela@estudiocontableyseguros.com">micaela@estudiocontableyseguros.com</a></p>
+        </div>
+        <div class="contact-col">
+          <h3 class="contact-title">Horario</h3>
+          <p>Lunes a Viernes</p>
+          <p>9:00 a 13:00 hs</p>
+          <p>15:00 a 19:00 hs</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <p>&copy; 2026 Conta Seguros &middot; Estudio Contable y de Seguros &middot; Todos los derechos reservados</p>
+      <div class="footer-social">
+        <a href="https://instagram.com/conta.seguros" target="_blank" rel="noopener" aria-label="Instagram">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="0.6" fill="currentColor"/></svg>
+        </a>
+        <a href="https://wa.me/5493564201345" target="_blank" rel="noopener" aria-label="WhatsApp">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M17.5 14.4c-.3-.1-1.7-.8-2-.9-.3-.1-.4-.1-.6.1-.2.3-.7.9-.9 1.1-.2.2-.3.2-.6.1-.3-.1-1.2-.4-2.3-1.4-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.5.1-.6.1-.1.3-.3.4-.5.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5 0-.1-.6-1.4-.8-2-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.4-.2.3-.9.9-.9 2.2 0 1.3.9 2.5 1.1 2.7.1.2 1.8 2.7 4.3 3.8 1.6.7 2.2.7 3 .6.5-.1 1.7-.7 1.9-1.3.2-.7.2-1.2.2-1.3-.1-.1-.2-.1-.5-.3z"/><path d="M12 2C6.5 2 2 6.5 2 12c0 1.8.5 3.5 1.3 5L2 22l5.1-1.3c1.4.8 3.1 1.3 4.9 1.3 5.5 0 10-4.5 10-10S17.5 2 12 2zm0 18c-1.6 0-3.1-.4-4.4-1.2l-.3-.2-3.2.8.9-3.1-.2-.3C3.9 14.7 3.5 13.4 3.5 12c0-4.7 3.8-8.5 8.5-8.5s8.5 3.8 8.5 8.5-3.8 8.5-8.5 8.5z"/></svg>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- WhatsApp FAB -->
+  <a href="https://wa.me/5493564201345?text=Hola%20Conta%20Seguros%2C%20quisiera%20m%C3%A1s%20informaci%C3%B3n" class="whatsapp-fab" target="_blank" rel="noopener" aria-label="Contactar por WhatsApp">
+    <svg viewBox="0 0 24 24"><path d="M17.5 14.4c-.3-.1-1.7-.8-2-.9-.3-.1-.4-.1-.6.1-.2.3-.7.9-.9 1.1-.2.2-.3.2-.6.1-.3-.1-1.2-.4-2.3-1.4-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.5.1-.6.1-.1.3-.3.4-.5.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5 0-.1-.6-1.4-.8-2-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.4-.2.3-.9.9-.9 2.2 0 1.3.9 2.5 1.1 2.7.1.2 1.8 2.7 4.3 3.8 1.6.7 2.2.7 3 .6.5-.1 1.7-.7 1.9-1.3.2-.7.2-1.2.2-1.3-.1-.1-.2-.1-.5-.3z"/><path d="M12 2C6.5 2 2 6.5 2 12c0 1.8.5 3.5 1.3 5L2 22l5.1-1.3c1.4.8 3.1 1.3 4.9 1.3 5.5 0 10-4.5 10-10S17.5 2 12 2zm0 18c-1.6 0-3.1-.4-4.4-1.2l-.3-.2-3.2.8.9-3.1-.2-.3C3.9 14.7 3.5 13.4 3.5 12c0-4.7 3.8-8.5 8.5-8.5s8.5 3.8 8.5 8.5-3.8 8.5-8.5 8.5z"/></svg>
+  </a>
+
+  <script src="script.js"></script>
+</body>
+</html>

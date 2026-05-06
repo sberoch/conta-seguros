@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="es-ar">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Seguros — Conta Seguros | Coberturas individuales, empresariales y agropecuarios</title>
+  <meta name="description" content="Seguros individuales, de empresas y agropecuarios. Trabajamos con las principales aseguradoras del país. Asesoramiento personalizado en Córdoba.">
+  <link rel="icon" type="image/svg+xml" href="img/logo.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Figtree:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="header" id="header">
+    <div class="header-inner">
+      <a href="index.html" class="logo-link">
+        <img src="img/logo-white.svg" alt="Conta Seguros" class="logo">
+      </a>
+      <button class="hamburger" id="hamburger" aria-label="Abrir menu">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="nav" id="nav">
+        <ul class="nav-list">
+          <li class="nav-item"><a href="index.html">Inicio</a></li>
+          <li class="nav-item"><a href="servicios.html">Estudio Contable</a></li>
+          <li class="nav-item has-submenu">
+            <a href="seguros.html">Seguros <svg class="chevron" width="10" height="6" viewBox="0 0 10 6"><path d="M1 1l4 4 4-4" stroke="currentColor" stroke-width="1.5" fill="none"/></svg></a>
+            <ul class="submenu">
+              <li><a href="#individuales">Seguros Individuales</a></li>
+              <li><a href="#empresas">Seguros de Empresas</a></li>
+              <li><a href="#agropecuarios">Seguros Agropecuarios</a></li>
+            </ul>
+          </li>
+          <li class="nav-item"><a href="contacto.html">Contacto</a></li>
+        </ul>
+        <a href="contacto.html" class="nav-cta">Cotizar</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Page Hero -->
+  <section class="page-hero">
+    <div class="parallax-bg" data-parallax="0.3">
+      <img src="img/seguros-hero.jpg" alt="" class="parallax-img">
+    </div>
+    <div class="hero-overlay"></div>
+    <div class="page-hero-content">
+      <h1 class="page-hero-title">Seguros que <em>te respaldan</em></h1>
+      <p class="page-hero-sub">Asesoramiento integral con las principales aseguradoras del país. Coberturas para tu vida personal, tu empresa y tu producción agropecuaria.</p>
+    </div>
+  </section>
+
+  <!-- Why Choose Us -->
+  <section class="section-why">
+    <div class="container">
+      <div class="services-header" data-reveal>
+        <span class="section-label">Cómo trabajamos</span>
+        <h2 class="services-heading">Más que <em>vender pólizas</em></h2>
+        <p class="services-intro">Te acompañamos antes, durante y después de la contratación. Analizamos tu situación, comparamos opciones y estamos a tu lado cuando más lo necesitás.</p>
+      </div>
+
+      <div class="why-grid" data-stagger>
+        <div class="why-item">
+          <div class="why-icon">
+            <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.35-4.35"/></svg>
+          </div>
+          <h3 class="why-title">Análisis previo</h3>
+          <p class="why-desc">Identificamos riesgos reales y necesidades concretas antes de proponer una cobertura.</p>
+        </div>
+        <div class="why-item">
+          <div class="why-icon">
+            <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M9 11H7l5-9 5 9h-2"/><path d="M5 13l7 9 7-9"/></svg>
+          </div>
+          <h3 class="why-title">Mejores condiciones</h3>
+          <p class="why-desc">Comparamos cotizaciones de varias aseguradoras para conseguir relación precio/cobertura óptima.</p>
+        </div>
+        <div class="why-item">
+          <div class="why-icon">
+            <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>
+          </div>
+          <h3 class="why-title">Trámites por vos</h3>
+          <p class="why-desc">Nos ocupamos de la gestión completa: contratación, modificaciones, denuncias y seguimiento.</p>
+        </div>
+        <div class="why-item">
+          <div class="why-icon">
+            <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+          </div>
+          <h3 class="why-title">Acompañamiento ante siniestros</h3>
+          <p class="why-desc">Estamos a tu lado en el momento más importante: cuando hay que reclamar.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Insurance Categories Detailed -->
+  <section class="section-insurance-categories">
+    <div class="container">
+
+      <!-- Individuales -->
+      <div class="insurance-cat" id="individuales" data-reveal>
+        <div class="insurance-cat-grid">
+          <div class="insurance-cat-img">
+            <img src="img/seguros-individuales.jpg" alt="Seguros Individuales">
+            <div class="insurance-cat-img-tag">Individuales</div>
+          </div>
+          <div class="insurance-cat-content">
+            <span class="section-label">Para vos y tu familia</span>
+            <h2 class="insurance-cat-title">Seguros <em>Individuales</em></h2>
+            <p class="insurance-cat-desc">Coberturas pensadas para proteger lo más importante: tu salud, tu familia y tus bienes personales. Desde el seguro del auto hasta planes de retiro, te ayudamos a elegir lo que mejor se adapta a tu etapa de vida.</p>
+            <ul class="insurance-list">
+              <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6L9 17l-5-5"/></svg>Seguro automotor</li>
+              <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6L9 17l-5-5"/></svg>Seguro de motos</li>
+              <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6L9 17l-5-5"/></svg>Seguro de hogar</li>
+              <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6L9 17l-5-5"/></svg>Accidentes personales</li>
+              <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6L9 17l-5-5"/></svg>Seguro de vida</li>
+              <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6L9 17l-5-5"/></svg>Seguro de salud</li>
+              <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6L9 17l-5-5"/></svg>Asistencia al viajero</li>
+              <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6L9 17l-5-5"/></svg>Seguro de retiro</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <!-- Empresas -->
+      <div class="insurance-cat" id="empresas" data-reveal>
+        <div class="insurance-cat-grid reverse">
+          <div class="insurance-cat-content">
+            <span class="section-label">Para tu negocio</span>
+            <h2 class="insurance-cat-title">Seguros de <em>Empresas</em></h2>
+            <p class="insurance-cat-desc">Protegemos los activos, las operaciones y la responsabilidad de tu empresa. Trabajamos con comercios, industrias, transportistas y desarrolladores para ofrecer una cobertura que esté a la altura del riesgo real del negocio.</p>
+            <ul class="insurance-list">
+              <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6L9 17l-5-5"/></svg>Flotas de vehículos</li>
+              <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6L9 17l-5-5"/></svg>Comercio integral</li>
+              <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6L9 17l-5-5"/></svg>Industria integral</li>
+              <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6L9 17l-5-5"/></svg>Consorcios y edificios</li>
+              <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6L9 17l-5-5"/></svg>Construcción y montaje</li>
+              <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6L9 17l-5-5"/></svg>Transporte de mercaderías</li>
+              <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6L9 17l-5-5"/></svg>Caución y garantías</li>
+              <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6L9 17l-5-5"/></svg>Aeronaves y buques</li>
+              <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6L9 17l-5-5"/></svg>Responsabilidad civil</li>
+              <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6L9 17l-5-5"/></svg>ART y vida obligatorio</li>
+            </ul>
+          </div>
+          <div class="insurance-cat-img">
+            <img src="img/seguros-empresas.jpg" alt="Seguros de Empresas">
+            <div class="insurance-cat-img-tag">Empresas</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Agropecuarios -->
+      <div class="insurance-cat" id="agropecuarios" data-reveal>
+        <div class="insurance-cat-grid">
+          <div class="insurance-cat-img">
+            <img src="img/seguros-agro.jpg" alt="Seguros Agropecuarios">
+            <div class="insurance-cat-img-tag">Agropecuarios</div>
+          </div>
+          <div class="insurance-cat-content">
+            <span class="section-label">Para el campo</span>
+            <h2 class="insurance-cat-title">Seguros <em>Agropecuarios</em></h2>
+            <p class="insurance-cat-desc">El campo enfrenta riesgos únicos. Protegemos tu producción, tu maquinaria, tu hacienda y tu logística con coberturas específicas, diseñadas a partir de la realidad del productor agropecuario argentino.</p>
+            <ul class="insurance-list">
+              <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6L9 17l-5-5"/></svg>Granizo</li>
+              <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6L9 17l-5-5"/></svg>Incendio rural</li>
+              <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6L9 17l-5-5"/></svg>Multirriesgo agrícola</li>
+              <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6L9 17l-5-5"/></svg>Silo bolsa</li>
+              <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6L9 17l-5-5"/></svg>Transporte de mercaderías</li>
+              <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6L9 17l-5-5"/></svg>Ganado y hacienda</li>
+              <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6L9 17l-5-5"/></svg>Vehículos rurales</li>
+              <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6L9 17l-5-5"/></svg>Maquinaria agrícola</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Insurers Parallax -->
+  <section class="parallax-sectors">
+    <div class="parallax-bg" data-parallax="0.25">
+      <img src="img/seguros-cta.jpg" alt="" class="parallax-img">
+    </div>
+    <div class="parallax-break-overlay"></div>
+    <div class="container">
+      <div class="sectors-content" data-reveal>
+        <span class="section-label section-label--light">Aseguradoras aliadas</span>
+        <h2 class="sectors-heading">Trabajamos con <em>las principales</em> compañías</h2>
+        <div class="sectors-tags" data-stagger>
+          <span class="sector-tag">Sancor Seguros</span>
+          <span class="sector-tag">La Segunda</span>
+          <span class="sector-tag">San Cristóbal</span>
+          <span class="sector-tag">Federación Patronal</span>
+          <span class="sector-tag">Río Uruguay</span>
+          <span class="sector-tag">Allianz</span>
+          <span class="sector-tag">Mercantil Andina</span>
+          <span class="sector-tag">Provincia Seguros</span>
+          <span class="sector-tag">Galeno</span>
+          <span class="sector-tag">Zurich</span>
+          <span class="sector-tag">SMG Seguros</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Process Section -->
+  <section class="section-services">
+    <div class="container">
+      <div class="services-header" data-reveal>
+        <span class="section-label">Cómo cotizamos</span>
+        <h2 class="services-heading">Tres pasos simples <em>para asegurarte</em></h2>
+        <p class="services-intro">Hacemos el proceso liviano para que en pocos días tengas la cobertura activa.</p>
+      </div>
+
+      <div class="services-grid" data-stagger>
+        <div class="service-card">
+          <div class="service-card-number">01</div>
+          <div class="service-card-icon">
+            <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+          </div>
+          <h3 class="service-card-title">Contanos qué necesitás</h3>
+          <p class="service-card-desc">Completá un formulario o escribinos por WhatsApp. Te hacemos las preguntas necesarias para entender tu caso.</p>
+        </div>
+
+        <div class="service-card">
+          <div class="service-card-number">02</div>
+          <div class="service-card-icon">
+            <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 3v18h18"/><path d="M7 16l4-6 4 4 5-8"/></svg>
+          </div>
+          <h3 class="service-card-title">Comparamos opciones</h3>
+          <p class="service-card-desc">Te enviamos cotizaciones de varias aseguradoras con explicación clara de coberturas, exclusiones y franquicias.</p>
+        </div>
+
+        <div class="service-card">
+          <div class="service-card-number">03</div>
+          <div class="service-card-icon">
+            <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg>
+          </div>
+          <h3 class="service-card-title">Contratamos y acompañamos</h3>
+          <p class="service-card-desc">Gestionamos toda la documentación y quedamos a tu disposición para modificaciones, renovaciones y siniestros.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="parallax-cta">
+    <div class="parallax-bg" data-parallax="0.35">
+      <img src="img/parallax-cta.jpg" alt="" class="parallax-img">
+    </div>
+    <div class="parallax-cta-overlay"></div>
+    <div class="parallax-cta-content" data-reveal>
+      <h2 class="cta-heading">Cotizá tu seguro <em>sin compromiso</em></h2>
+      <p class="cta-sub">Contanos qué querés asegurar y en menos de 48hs te acercamos las mejores opciones del mercado.</p>
+      <div class="cta-actions">
+        <a href="contacto.html" class="btn btn-primary btn-lg">Solicitar cotización <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5"/></svg></a>
+        <a href="https://wa.me/5493564201345?text=Hola%20Conta%20Seguros%2C%20quisiera%20cotizar%20un%20seguro" class="btn btn-outline btn-lg" target="_blank" rel="noopener">WhatsApp</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <p>&copy; 2026 Conta Seguros &middot; Estudio Contable y de Seguros &middot; Todos los derechos reservados</p>
+      <div class="footer-social">
+        <a href="https://instagram.com/conta.seguros" target="_blank" rel="noopener" aria-label="Instagram">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="0.6" fill="currentColor"/></svg>
+        </a>
+        <a href="https://wa.me/5493564201345" target="_blank" rel="noopener" aria-label="WhatsApp">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M17.5 14.4c-.3-.1-1.7-.8-2-.9-.3-.1-.4-.1-.6.1-.2.3-.7.9-.9 1.1-.2.2-.3.2-.6.1-.3-.1-1.2-.4-2.3-1.4-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.5.1-.6.1-.1.3-.3.4-.5.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5 0-.1-.6-1.4-.8-2-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.4-.2.3-.9.9-.9 2.2 0 1.3.9 2.5 1.1 2.7.1.2 1.8 2.7 4.3 3.8 1.6.7 2.2.7 3 .6.5-.1 1.7-.7 1.9-1.3.2-.7.2-1.2.2-1.3-.1-.1-.2-.1-.5-.3z"/><path d="M12 2C6.5 2 2 6.5 2 12c0 1.8.5 3.5 1.3 5L2 22l5.1-1.3c1.4.8 3.1 1.3 4.9 1.3 5.5 0 10-4.5 10-10S17.5 2 12 2zm0 18c-1.6 0-3.1-.4-4.4-1.2l-.3-.2-3.2.8.9-3.1-.2-.3C3.9 14.7 3.5 13.4 3.5 12c0-4.7 3.8-8.5 8.5-8.5s8.5 3.8 8.5 8.5-3.8 8.5-8.5 8.5z"/></svg>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- WhatsApp FAB -->
+  <a href="https://wa.me/5493564201345?text=Hola%20Conta%20Seguros%2C%20quisiera%20cotizar%20un%20seguro" class="whatsapp-fab" target="_blank" rel="noopener" aria-label="Contactar por WhatsApp">
+    <svg viewBox="0 0 24 24"><path d="M17.5 14.4c-.3-.1-1.7-.8-2-.9-.3-.1-.4-.1-.6.1-.2.3-.7.9-.9 1.1-.2.2-.3.2-.6.1-.3-.1-1.2-.4-2.3-1.4-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.5.1-.6.1-.1.3-.3.4-.5.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5 0-.1-.6-1.4-.8-2-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.4-.2.3-.9.9-.9 2.2 0 1.3.9 2.5 1.1 2.7.1.2 1.8 2.7 4.3 3.8 1.6.7 2.2.7 3 .6.5-.1 1.7-.7 1.9-1.3.2-.7.2-1.2.2-1.3-.1-.1-.2-.1-.5-.3z"/><path d="M12 2C6.5 2 2 6.5 2 12c0 1.8.5 3.5 1.3 5L2 22l5.1-1.3c1.4.8 3.1 1.3 4.9 1.3 5.5 0 10-4.5 10-10S17.5 2 12 2zm0 18c-1.6 0-3.1-.4-4.4-1.2l-.3-.2-3.2.8.9-3.1-.2-.3C3.9 14.7 3.5 13.4 3.5 12c0-4.7 3.8-8.5 8.5-8.5s8.5 3.8 8.5 8.5-3.8 8.5-8.5 8.5z"/></svg>
+  </a>
+
+  <script src="script.js"></script>
+</body>
+</html>

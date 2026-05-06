@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 60" fill="none">
+  <g transform="translate(8, 8)">
+    <path d="M22 2 L40 9 L40 22 C40 32 32 40 22 44 C12 40 4 32 4 22 L4 9 Z" stroke="#2f8c73" stroke-width="1.6" fill="none"/>
+    <path d="M27 18 C25 16 22 15 20 15 C16 15 13 18 13 22 C13 26 16 29 20 29 C22 29 25 28 27 26" stroke="#1a2754" stroke-width="2" stroke-linecap="round" fill="none"/>
+  </g>
+  <text x="58" y="28" font-family="Cormorant Garamond, Georgia, serif" font-size="22" font-weight="500" fill="#1a2754" letter-spacing="0.5">Conta <tspan font-style="italic" fill="#2f8c73">Seguros</tspan></text>
+  <text x="58" y="46" font-family="Figtree, system-ui, sans-serif" font-size="8" font-weight="500" fill="#1a2754" opacity="0.55" letter-spacing="2.4">CONTABLE · SEGUROS · CÓRDOBA</text>
+</svg>
